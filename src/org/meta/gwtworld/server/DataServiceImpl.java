@@ -60,7 +60,7 @@ public class DataServiceImpl extends RemoteServiceServlet implements
 			}
 			TypedQuery<T> tq=em.createQuery(c);
 			List<T> l=tq.getResultList();
-			assert(l.size()==1);
+			assert l.size()==1;
 			return l.get(0);
 		} else {
 			return null;

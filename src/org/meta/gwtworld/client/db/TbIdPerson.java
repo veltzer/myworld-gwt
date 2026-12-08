@@ -11,13 +11,6 @@ import javax.persistence.*;
 @Entity
 @Table(name="TbIdPerson")
 public class TbIdPerson implements Serializable {
-	@Override
-	public String toString() {
-		return firstname+ " "+surname;
-	}
-	public String getFullname() {
-		return toString();
-	}
 	private static final long serialVersionUID = 1L;
 
 	@Id
@@ -36,6 +29,13 @@ public class TbIdPerson implements Serializable {
 	private String surname;
 
 	public TbIdPerson() {
+	}
+	@Override
+	public String toString() {
+		return firstname+ " "+surname;
+	}
+	public String getFullname() {
+		return toString();
 	}
 
 	public int getId() {
