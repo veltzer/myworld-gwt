@@ -9,7 +9,7 @@ import com.sencha.gxt.widget.core.client.form.ComboBox;
 
 public class MyCombo {
 	
-	public static <T,T_Props> ComboBox<T> createCombo(ModelKeyProvider<T> key, LabelProvider<T> lp,final DataServiceAsync ds) {
+	public static <T,P> ComboBox<T> createCombo(ModelKeyProvider<T> key, LabelProvider<T> lp,final DataServiceAsync ds) {
 	    final ListStore<T> store = new ListStore<T>(key);
 		final ComboBox<T> combo=new ComboBox<T>(store,lp);
 		combo.setForceSelection(true);

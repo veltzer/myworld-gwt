@@ -79,24 +79,24 @@ public class Gwtworld implements EntryPoint {
 		
 		VerticalLayoutContainer vlc=new VerticalLayoutContainer();
 		
-		TbIdPersonProperties person_props = GWT.create(TbIdPersonProperties.class);
-		final ComboBox<TbIdPerson> personCombo=MyCombo.createCombo(person_props.key(), person_props.label(), ds);
+		TbIdPersonProperties personProps = GWT.create(TbIdPersonProperties.class);
+		final ComboBox<TbIdPerson> personCombo=MyCombo.createCombo(personProps.key(), personProps.label(), ds);
 	    ds.getTbIdPerson(new ComboAsync<TbIdPerson>(personCombo));
 		vlc.add(new FieldLabel(personCombo, "Person"), new VerticalLayoutData(1, -1));
 
-		TbWkWorkProperties work_props = GWT.create(TbWkWorkProperties.class);
-		final ComboBox<TbWkWork> workCombo=MyCombo.createCombo(work_props.key(), work_props.label(), ds);
+		TbWkWorkProperties workProps = GWT.create(TbWkWorkProperties.class);
+		final ComboBox<TbWkWork> workCombo=MyCombo.createCombo(workProps.key(), workProps.label(), ds);
 	    ds.getTbWkWork(new ComboAsync<TbWkWork>(workCombo));
 		workCombo.setEmptyText("Put the name of the work here...");
 		vlc.add(new FieldLabel(workCombo, "Work"), new VerticalLayoutData(1, -1));
 
-		TbDeviceProperties device_props = GWT.create(TbDeviceProperties.class);
-		final ComboBox<TbDevice> deviceCombo=MyCombo.createCombo(device_props.key(), device_props.label(), ds);
+		TbDeviceProperties deviceProps = GWT.create(TbDeviceProperties.class);
+		final ComboBox<TbDevice> deviceCombo=MyCombo.createCombo(deviceProps.key(), deviceProps.label(), ds);
 	    ds.getTbDevice(new ComboAsync<TbDevice>(deviceCombo));
 		vlc.add(new FieldLabel(deviceCombo, "Device"), new VerticalLayoutData(1, -1));
 		
-		TbLocationProperties loc_props = GWT.create(TbLocationProperties.class);
-		final ComboBox<TbLocation> locCombo=MyCombo.createCombo(loc_props.key(), loc_props.label(), ds);
+		TbLocationProperties locProps = GWT.create(TbLocationProperties.class);
+		final ComboBox<TbLocation> locCombo=MyCombo.createCombo(locProps.key(), locProps.label(), ds);
 	    ds.getTbLocation(new ComboAsync<TbLocation>(locCombo));
 		vlc.add(new FieldLabel(locCombo, "Location"), new VerticalLayoutData(1, -1));
 		
